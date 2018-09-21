@@ -144,6 +144,50 @@ https://www.amazon.in/Ximimark-Playdough-Educational-Plasticine-Supplies/dp/B07B
 
 ## Cost estimation of existing solution
 
+                                                  Table No.2 
+![capture 14](https://user-images.githubusercontent.com/42474618/45898700-5fb47080-bdf8-11e8-9f25-c7b655a5efd1.PNG)
+
+## References
+
+1.https://www.amazon.in/SunRobotics-Johnson-Motor-200-Robotics-Application/dp/B07311L6FM?tag=googinhydr18418-21&tag=googinkenshoo-21&ascsubtag=99ed4960-5daa-4831-808e-56ec930c0ff9
+
+2.https://www.amazon.in/Fansport-Tracker-Tracking-Purpose-Motorcycle/dp/B07DNPJGQ1?tag=googinhydr18418-21&tag=googinkenshoo-21&ascsubtag=99ed4960-5daa-4831-808e-56ec930c0ff9 
+
+3.https://robu.in/product/kangaroo-x2-motion-controller/?gclid=EAIaIQobChMIjI6o79PM3QIVWAwrCh0ITg6OEAYYBiABEgJtSPD_BwE
+
+4.https://www.amazon.in/Sunding-Function-Waterproof-Speedometer-Multicolour/dp/B01DSUGMWI?tag=googinhydr18418-21&tag=googinkenshoo-21&ascsubtag=99ed4960-5daa-4831-808e-56ec930c0ff9
+
+5.https://robokits.co.in/arduino/boards/arduino-uno-r3-based-robot-control-board?gclid=EAIaIQobChMIlKK-udTM3QIVwjUrCh3nOgSOEAYYAyABEgIPyfD_BwE 
+
+These above references are for the cost of components used for existing solutions.
+
+6.https://www.youtube.com/watch?v=Ztax9lCE-Mk
+
+7.https://www.youtube.com/watch?v=3KZlA--rJWg
+
+8.https://www.youtube.com/watch?v=hrsDBdnj5E8
+
+9.https://www.youtube.com/watch?v=R1fC33mAp_E 
+
+10.https://www.youtube.com/watch?v=7T1esQgRwrM 
+
+11.https://www.youtube.com/watch?v=S8YVlR_1hlo
+
+12.https://www.youtube.com/watch?v=uPbzhxYTioM
+
+13.https://en.wikipedia.org/wiki/Stepper_motor
+
+14.https://en.wikipedia.org/wiki/Arduino
+
+15.https://www.webopedia.com/TERM/E/expansion_board.html
+
+16.https://hackaday.io/project/20884-pablo-odysseus 
+
+17.https://www.amazon.com/Crystal-Pix-Robots-Scene-Sand/dp/B00IGLR3SM
+
+18.https://www.amazon.in/Ximimark-Playdough-Educational-Plasticine-Supplies/dp/B07BQ12YZ3
+
+19.
 
 
 
