@@ -58,16 +58,23 @@ Sand sculptures are made and enjoyed by all age groups. It was originated in Haw
 A coffee table which can create beautiful sand art by the help of marble.
 ![capture 7](https://user-images.githubusercontent.com/42474618/45877124-789e3100-bdba-11e8-8e7f-1a5a446f25cd.PNG)
 
+                                                Fig.7 
+
 2.https://www.youtube.com/watch?v=3KZlA--rJWg
 A sand art making robot Pablo using motors, sabertooth controller, GPS, odometer, compass.
 The goal is to draw large drawing on the beach. The robot aims to trace the path on the sand with the help of map, GPS and sensors.
 Website name: https://hackaday.io/project/20884-pablo-odysseus 
-![capture 9](https://user-images.githubusercontent.com/42474618/45877143-8489f300-bdba-11e8-9e96-d1087b0b6488.PNG) 
 
+![capture 9](https://user-images.githubusercontent.com/42474618/45877143-8489f300-bdba-11e8-9e96-d1087b0b6488.PNG)
+
+                                                Fig.8
+                                                 
 3.https://www.youtube.com/watch?v=hrsDBdnj5E8
 In this type of robot four cables are being used to make designs
 
 ![capture 8](https://user-images.githubusercontent.com/42474618/45877140-7fc53f00-bdba-11e8-823c-2d4f719fff79.PNG)
+
+                                                Fig.9
 
 4.https://www.youtube.com/watch?v=R1fC33mAp_E 
 This is the sand plotter to make designs on the table which is being operated by the table.
@@ -79,6 +86,8 @@ This machine can be used to write on the sand and it can also draw. It is a sand
 This robot is used to write which we can be converted into sand art machine with minor tweaks.
 
 ![capture 10](https://user-images.githubusercontent.com/42474618/45877911-fc591d00-bdbc-11e8-8bd1-865bfe55362a.PNG)
+
+                                                 Fig.10
 
 ## DIY project
 
@@ -105,11 +114,15 @@ These are the links for reference to know the components.
 
 ![capture 12](https://user-images.githubusercontent.com/42474618/45880623-41358180-bdc6-11e8-929b-9667883cbd98.PNG)
 
+                                                   Fig.11
+
 a stepper motor is a one brushless DC motor that divides a full rotation into a number equal steps.
 
 ## Arduino
 
 ![capture 13](https://user-images.githubusercontent.com/42474618/45880749-a12c2800-bdc6-11e8-96cf-68cbb5e498fc.PNG)
+
+                                                    Fig.12
 
 It is a widely used open source microcontroller board based on microchip ATmega328P microcontoller.
 
@@ -128,6 +141,8 @@ https://www.amazon.com/Crystal-Pix-Robots-Scene-Sand/dp/B00IGLR3SM
 
 https://www.amazon.in/Ximimark-Playdough-Educational-Plasticine-Supplies/dp/B07BQ12YZ3
  The size of it is 23*23 cm. There will be a frame and the children should start putting colored sand in it to make a beautiful picture.
+
+## Cost estimation of existing solution
 
 
 
